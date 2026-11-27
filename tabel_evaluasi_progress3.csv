@@ -1,0 +1,5 @@
+Pendekatan,Jenis Input,Accuracy,Macro F1
+PCD + ML (Random Forest),7 Fitur Tabular,1.0,1.0
+PCD + ML (SVM RBF),7 Fitur Tabular,1.0,1.0
+Raw Image + DL (MobileNetV2),Citra RGB Asli,0.9166666666666666,0.916083916083916
+PCD + DL (MobileNetV2),Citra 3-Kanal PCD,1.0,1.0
