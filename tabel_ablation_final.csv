@@ -1,5 +1,5 @@
 Skenario Ablation,Accuracy,Macro F1-Score
 1. ROI Saja (Tanpa Filter PCD),0.5,0.3333333333333333
 2. ROI + Gamma + CLAHE Saja,0.5,0.3333333333333333
-3. Tanpa Canny Edge (CLAHE + Morph),0.5833333333333334,0.4957983193277311
+3. Tanpa Canny Edge (CLAHE + Morph),0.8333333333333334,0.8285714285714285
 4. Full Pipeline PCD (3-Kanal Lengkap),1.0,1.0
