@@ -80,7 +80,7 @@ project-pcd-papan-tulis/
 | --- | --- | --- |
 | 1. ROI Saja (Tanpa Filter PCD) | `0.5000` | `0.3333` |
 | 2. ROI + Gamma + CLAHE Saja | `0.5000` | `0.3333` |
-| 3. Tanpa Canny Edge (CLAHE + Morph) | `0.5833` | `0.4958` |
+| 3. Tanpa Canny Edge (CLAHE + Morph) | `0.8333` | `0.8286` |
 | **4. Full Pipeline PCD (3-Kanal Lengkap)** | **`1.0000`** | **`1.0000`** |
 
 ---
